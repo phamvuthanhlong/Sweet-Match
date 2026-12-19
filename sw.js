@@ -1,10 +1,10 @@
 // The web build injects all hashed bundles, the HTML shell and game artwork.
 // Never delete or respond from another application on the same Pages origin.
 const root = new URL(self.registration.scope)
-const prefix = 'sweet-match-test-pulse5:' + root.pathname + ':'
-const revision = "0fe480641ec553390a07"
+const prefix = 'sweet-match-test-first20score:' + root.pathname + ':'
+const revision = "c07f010389d4c6e02bfb"
 const cacheName = prefix + revision
-const urls = ["assets/atlas.json","assets/atlas.png","assets/game-CYaaYQwc.js","assets/game-CzYmusHn.css","assets/index--y9K9Xwx.css","assets/index-CUXKfO-C.js","assets/v2-C44JwcZt.json","assets/v2-DnkB168y.png","assets/v2-app-mWDqeUza.css","assets/v2-app-vwT0hsxx.js","assets/viewport-CMAKqQPZ.js","assets/worlds/0.png","assets/worlds/1.png","assets/worlds/2.png","assets/worlds/3.png","assets/worlds/4.png","assets/worlds/5.png","assets/worlds/6.png","assets/worlds/7.png","assets/worlds/8.png","assets/worlds/9.png","index.html"].map(file => new URL(file,root).href)
+const urls = ["assets/atlas.json","assets/atlas.png","assets/game-CzYmusHn.css","assets/game-JbxWCFns.js","assets/index--y9K9Xwx.css","assets/index-BXZFjuQ0.js","assets/v2-C44JwcZt.json","assets/v2-DnkB168y.png","assets/v2-app-DjabRBF4.js","assets/v2-app-mWDqeUza.css","assets/viewport-lhWUM57U.js","assets/worlds/0.png","assets/worlds/1.png","assets/worlds/2.png","assets/worlds/3.png","assets/worlds/4.png","assets/worlds/5.png","assets/worlds/6.png","assets/worlds/7.png","assets/worlds/8.png","assets/worlds/9.png","index.html"].map(file => new URL(file,root).href)
 const shell = new URL('index.html',root).href
 self.addEventListener('install',event => {
   event.waitUntil((async()=>{
